@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.docnest.app.ui.dashboard.DashboardFragment"
+        android:label="@string/nav_dashboard" />
+
+    <fragment
+        android:id="@+id/filesFragment"
+        android:name="com.docnest.app.ui.files.FilesFragment"
+        android:label="@string/nav_files" />
+
+    <fragment
+        android:id="@+id/toolsFragment"
+        android:name="com.docnest.app.ui.tools.ToolsFragment"
+        android:label="@string/nav_tools" />
+
+    <fragment
+        android:id="@+id/organizationsFragment"
+        android:name="com.docnest.app.ui.orgs.OrganizationsFragment"
+        android:label="@string/nav_orgs" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.docnest.app.ui.profile.ProfileFragment"
+        android:label="@string/nav_profile" />
+</navigation>

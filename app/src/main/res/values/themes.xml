@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DocNest" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/dn_primary</item>
+        <item name="colorOnPrimary">@color/dn_on_primary</item>
+        <item name="colorPrimaryContainer">@color/dn_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/dn_on_primary_container</item>
+        <item name="colorSecondary">@color/dn_secondary</item>
+        <item name="colorOnSecondary">@color/dn_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/dn_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/dn_on_secondary_container</item>
+        <item name="colorTertiary">@color/dn_tertiary</item>
+        <item name="colorSurface">@color/dn_surface</item>
+        <item name="colorSurfaceVariant">@color/dn_surface_variant</item>
+        <item name="colorOnSurface">@color/dn_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/dn_on_surface_variant</item>
+        <item name="colorOutline">@color/dn_outline</item>
+        <item name="colorError">@color/dn_error</item>
+        <item name="android:statusBarColor">@color/dn_surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

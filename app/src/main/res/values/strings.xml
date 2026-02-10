@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DocNest</string>
+    <string name="tagline">Smart Document &amp; File Workspace</string>
+
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_orgs">Teams</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="login_title">Welcome back</string>
+    <string name="register_title">Create account</string>
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="upload_file">Upload File</string>
+    <string name="new_folder">New Folder</string>
+</resources>

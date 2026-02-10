@@ -1,0 +1,34 @@
+FROM node:20-bookworm AS base
+WORKDIR /app
+COPY server/package*.json ./
+RUN npm ci --omit=dev
+
+FROM node:20-bookworm AS runtime
+WORKDIR /app
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+  qpdf \
+  libreoffice \
+  poppler-utils \
+  dumb-init \
+  && rm -rf /var/lib/apt/lists/*
+
+COPY --from=base /app/node_modules ./node_modules
+COPY server/src ./src
+COPY server/package*.json ./
+
+RUN mkdir -p /app/shared/temp/uploads /app/shared/public/processed /app/shared/s3-local && \
+    chown -R node:node /app/shared && \
+    chmod -R 755 /app/shared
+
+USER node
+
+ENV NODE_ENV=production
+ENV PORT=8080
+ENV SHARED_BASE_DIR=/app/shared
+ENV WORKER_CONCURRENCY=2
+
+EXPOSE 8080
+
+ENTRYPOINT ["dumb-init", "--"]
+CMD ["npm", "run", "start:all"]
